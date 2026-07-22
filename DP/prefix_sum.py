@@ -8,7 +8,6 @@ while(i<=len(a)-1):
 
 print(f'sum of prefixes of givn array {psum}')
 
-#User given sub array prefix sum
 
 
 
