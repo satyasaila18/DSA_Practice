@@ -60,6 +60,3 @@ binary_search(res,target)
 print("________________________________________________________________________")
 print("Ternary Search : ")
 ternary_search(res,target)
-
-
-    
