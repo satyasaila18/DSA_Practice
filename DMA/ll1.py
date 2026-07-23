@@ -29,3 +29,6 @@ print(save.next)
 print(head.data)
 print(head.next)
 
+print(temp.data)
+print(temp.next)
+
