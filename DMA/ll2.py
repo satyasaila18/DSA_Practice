@@ -33,3 +33,7 @@ print(save)
 print(temp)
 print(head.next)
 print(head.data)
+
+
+    
+    
