@@ -24,7 +24,7 @@ print()
 print(temp.data) 
 print(temp.left)       
 print(temp.right) 
-print(tail)        #  
+print(tail)         
 
 temp=Node(30)
 tail.right=temp
@@ -47,3 +47,18 @@ print(temp.left)
 print(temp.right)
 print(tail)
 
+
+#traversing from Head
+print("From Left to Right")
+x=head
+while(x!=None):
+    print(x.data)
+    x=x.right
+
+print()
+#traaversing from Tail
+print("From Right to left")
+y=tail
+while(y!=None):
+    print(y.data)
+    y=y.left
