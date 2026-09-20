@@ -31,3 +31,4 @@ while j<=len(b)-1:
     j+=1
 
 print(c)
+print(c)
